@@ -1,3 +1,6 @@
+'use client'
+import { useAppDispatch } from "@/hooks/redux"
+import { openAcademy } from "@/redux/slices/modalSlice"
 import { Star } from "lucide-react"
 
 interface IAcademyItem {
@@ -7,8 +10,9 @@ interface IAcademyItem {
 }
 
 export const AcademyItem: React.FC<IAcademyItem> = ({name, id, descr}) => {
+    const dispatch = useAppDispatch();
     return (
-        <li className="flex px-4 py-5 border-t border-l-foreground">
+        <li className="flex px-4 py-5 border-t border-l-foreground" onClick={() => dispatch(openAcademy())}>
             <div className="w-fit h-full">
                 <h3>{name}</h3>
                     <div className="flex max-w-24 items-center">

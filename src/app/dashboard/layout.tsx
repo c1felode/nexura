@@ -1,4 +1,4 @@
-import { Header, SideBar } from "@/components";
+import { AcademyBar, Header, SideBar } from "@/components";
 
 export default function RootLayout({
   children,
