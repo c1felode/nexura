@@ -3,6 +3,6 @@ export {Footer} from './footer'
 export {Hero} from './hero'
 export {SideBar} from './sidebar'
 export {AcademiesList} from './academies-list'
-export {default as MapComponent} from './map-component'
+export {default as MapWrapper} from './map-wrapper'
 export {AcademyItem} from './academy-item'
-export {AcademyBar} from './academy-bar'
+export { default as AcademyBar } from "./academy-bar";

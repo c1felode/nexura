@@ -3,7 +3,7 @@ interface IAcademyBar {
     onClose?: () => void
 }
 
-export const AcademyBar: React.FC<IAcademyBar> = ({ className, onClose }) => {
+const AcademyBar: React.FC<IAcademyBar> = ({ className, onClose }) => {
     return (
         <div className={`bg-white h-full w-full overflow-scroll scrollbar-thin border border-foreground rounded-lg shadow-xl ${className}`}>
             <div className="sticky top-0 bg-white py-6 border-b border-t-foreground flex items-center justify-between px-4">
@@ -17,3 +17,5 @@ export const AcademyBar: React.FC<IAcademyBar> = ({ className, onClose }) => {
         </div>
     )
 }
+
+export default AcademyBar;

@@ -1,12 +1,10 @@
 'use client'
-import { useState } from "react";
 import dynamic from "next/dynamic";
 import type { NextPage } from "next"
-import { AcademyBar } from "@/components";
+import AcademyBar from "@/components/academy-bar"; // <-- direct import, not from barrel
 import { useSelector } from "react-redux";
 import { closeAcademy, selectIsAcademyOpen } from "@/redux/slices/modalSlice";
 import { useAppDispatch } from "@/hooks/redux";
-
 
 const MapComponent = dynamic(() => import("@/components/map-component"), {
     ssr: false,
@@ -19,7 +17,6 @@ const Dashboard: NextPage = () => {
     return (
         <div className="relative h-full w-full">
             <MapComponent />
-
             {isAcademyOpen && (
                 <>
                     <div
