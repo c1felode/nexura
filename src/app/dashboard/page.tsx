@@ -1,7 +1,7 @@
 'use client'
 import dynamic from "next/dynamic";
 import type { NextPage } from "next"
-import AcademyBar from "@/components/academy-bar"; // <-- direct import, not from barrel
+import AcademyBar from "@/components/academy-bar";
 import { useSelector } from "react-redux";
 import { closeAcademy, selectIsAcademyOpen } from "@/redux/slices/modalSlice";
 import { useAppDispatch } from "@/hooks/redux";

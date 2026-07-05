@@ -13,7 +13,6 @@ export default function StoreProvider({
   const storeRef = useRef<AppStore | null>(null);
   
   if (!storeRef.current) {
-    // Создаем экземпляр стора только один раз
     storeRef.current = makeStore();
   }
 

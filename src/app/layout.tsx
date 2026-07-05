@@ -3,14 +3,13 @@ import { Inter, DM_Sans } from 'next/font/google'
 import StoreProvider from '@/app/storeProvider';
 import "./globals.css";
 import { cn } from "@/lib/utils";
-import { Footer, Header } from "@/components";
 
 
 const dmSans = DM_Sans({subsets:['latin'],variable:'--font-sans'})
 
 const inter = Inter({
   subsets: ['latin'],
-  variable: '--font-map', // Специальный шрифт для карты
+  variable: '--font-map',
 })
 
 export const metadata: Metadata = {
