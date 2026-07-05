@@ -1,13 +1,14 @@
 import { createSlice } from '@reduxjs/toolkit';
 import type { RootState } from '@/redux/store';
 
-// 1. Описываем тип для состояния
 export interface ModalState {
   isAcademyOpen: boolean;
+  modalId: number | null
 }
 
 const initialState: ModalState = {
   isAcademyOpen: false,
+  modalId: null
 };
 
 export const modalSlice = createSlice({
@@ -19,6 +20,9 @@ export const modalSlice = createSlice({
     },
     closeAcademy: (state) => {
       state.isAcademyOpen = false;
+    },
+    setModalId: (state, action: {payload: number}) => {
+      state.modalId = action.payload
     }
   },
 
@@ -26,5 +30,6 @@ export const modalSlice = createSlice({
 
 
 export const selectIsAcademyOpen = (state: RootState) => state.modal.isAcademyOpen;
-export const { openAcademy, closeAcademy } = modalSlice.actions;
+export const selectModalId = (state: RootState) => state.modal.modalId
+export const { openAcademy, closeAcademy, setModalId } = modalSlice.actions;
 export default modalSlice.reducer;

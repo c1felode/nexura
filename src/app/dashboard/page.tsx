@@ -2,9 +2,8 @@
 import dynamic from "next/dynamic";
 import type { NextPage } from "next"
 import AcademyBar from "@/components/academy-bar";
-import { useSelector } from "react-redux";
 import { closeAcademy, selectIsAcademyOpen } from "@/redux/slices/modalSlice";
-import { useAppDispatch } from "@/hooks/redux";
+import { useAppDispatch, useAppSelector } from "@/hooks/redux";
 
 const MapComponent = dynamic(() => import("@/components/map-component"), {
     ssr: false,
@@ -13,7 +12,7 @@ const MapComponent = dynamic(() => import("@/components/map-component"), {
 
 const Dashboard: NextPage = () => {
     const dispatch = useAppDispatch();
-    const isAcademyOpen = useSelector(selectIsAcademyOpen);
+    const isAcademyOpen = useAppSelector(selectIsAcademyOpen);
     return (
         <div className="relative h-full w-full">
             <MapComponent />
