@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, DM_Sans } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next';
 import StoreProvider from '@/app/storeProvider';
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -28,7 +29,10 @@ export default function RootLayout({
       className={cn("font-sans", dmSans.variable, inter.variable)}
     >
       <StoreProvider>
-        <body className="min-h-full">{children}</body>
+        <body className="min-h-full">
+          {children}
+          <Analytics />
+        </body>
       </StoreProvider>
     </html>
   );
