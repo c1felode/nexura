@@ -16,7 +16,9 @@ const customIcon = L.divIcon({
 
 // 2. Данные учебных центров [Широта, Долгота] — Внимание: у Leaflet порядок [Lat, Lng]!
 const learningCenters = [
-  { id: 1, name: "IT Park Academy", coords: [41.3112, 69.2841] as [number, number] },
+  { id: 1, name: "IT Park Academy", coords: [41.302799, 69.314780] as [number, number] },
+  { id: 2, name: "Pdp Academy", coords: [41.2340, 69.2160] as [number, number] },
+  { id: 3, name: "Najot Ta'lim", coords: [41.285741, 69.203681] as [number, number] },
 ];
 
 export default function MapComponent() {
